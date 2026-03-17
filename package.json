@@ -1,0 +1,12 @@
+{
+  "name": "everlaunch-openclaw",
+  "version": "1.0.0",
+  "description": "OpenClaw AI agent service for EverLaunch QA and task management",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
